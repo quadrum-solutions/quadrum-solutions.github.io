@@ -6,6 +6,7 @@ title: "e2e Testing - reports"
 
 | Status | Version BE | Commit BE | Version FE | Commit FE | Reports | Date |
 |----------|----------|----------|----------|----------|----------|----------|
+| passed | nightly | 80cdfc6 | nightly | 0d29e46 | [link](reports/20261130015724_fe_nightly_be_nightly_passed_report.html) | 2026-11-30_01:57:24 |
 | passed | nightly | a82399b | nightly | 0d29e46 | [link](reports/20261129015703_fe_nightly_be_nightly_passed_report.html) | 2026-11-29_01:57:03 |
 | passed | nightly | a82399b | nightly | 0d29e46 | [link](reports/20261128015646_fe_nightly_be_nightly_passed_report.html) | 2026-11-28_01:56:46 |
 | passed | nightly | fb13069 | nightly | 529c144 | [link](reports/20261127015738_fe_nightly_be_nightly_passed_report.html) | 2026-11-27_01:57:38 |
